@@ -1,0 +1,69 @@
+# Tasación Osten Tower, Torre I – informe por unidad
+Camila O'Gorman 430, Puerto Madero. Unidades tasadas. Excel: `Tasacion_Osten_Tower_TorreI.xlsx` (fórmulas vivas; parámetro de homogeneizado en `Resumen!B2`).
+
+**Base:** 55 avisos de Zonaprop relevados el 18/12 por otra sesión (con m² cubiertos y exteriores por aviso), más 114 avisos de Argenprop de Puerto Madero (relevados acá, sobre m² cubiertos). Precios de **publicación**, no de cierre. Promedio cierre: sin dato.
+**Homogeneizado** = cubierto + exterior (balcón/terraza, siempre semicubierto) × 60%.
+
+## Referencias de USD/m² (avisos "Promedia = Sí")
+| Fuente | Avisos | Total prom. / mediana | Cubierto prom. / mediana | Homog. prom. / mediana |
+|---|---|---|---|---|
+| **Osten Torre I** | 14 de 21 | 5.589 / 5.533 | 8.173 / 8.235 | **6.397 / 6.350** |
+| Osten Torre II (en obra, referencia) | 17 de 18 | 6.201 / 6.250 | 7.516 / 7.577 | 6.665 / 6.819 |
+| Harbour Tower (mismo distrito) | 7 de 10 | 7.094 / 7.143 | 8.073 / 8.081 | 7.450 / 7.491 |
+| Puerto Madero usados, 2 amb | 5 de 6 | 5.837 / 5.593 | 6.267 / 5.772 | 5.997 / 5.772 |
+| Zona Argenprop (solo cubierto) | 28 de 114 | – | 5.764 / 5.413 | – |
+
+En Torre I el exterior pesa ~30% del total (47 m² = 33 + 14; 123 m² = 80 + 43; 173 m² = 125 + 48), por eso el USD/m² cubierto (8.200) es muy distinto del total (5.600). Excluidos de Torre I: 2 duplicados probables, 1 con piscina privada (premium), 1 en construcción con posible cesión, 1 de 114 m² a USD 450 k (outlier) y 1 con m² que no cierran.
+
+## P25 UF2 – 173 m² totales, 2 dorm
+- **Superficie:** 125 cubiertos + 48 exterior (tipología de Torre I de 173 m² según los avisos) → homogeneizado **153,8 m²**.
+- **Comparable directo:** aviso 59925359, piso 23, 173 m² (125 + 48), 2 cocheras, **USD 950.000** = 6.177 USD/m² homog. El de USD 970.000 (58832806) se tomó como duplicado del mismo piso. Es un solo aviso: poca base.
+- **Por m² de Torre I:** 153,8 × 6.397 = **USD 984 k** (promedio); × 6.350 = **977 k** (mediana).
+- **Tasación anterior 1,00–1,09 M** = 6.502–7.087 USD/m² homog.: queda 2–11% por encima de lo que hoy se publica para esa unidad y 4–14% sobre las dos medidas de Torre I. Podría justificarse con piso/vista (P25 vs piso 23) o cierres que no tengo.
+- **Cocheras:** sin confirmar. El comparable tiene 2 incluidas (≈100 mil): sin cochera queda ~850 k; ver sección de cocheras.
+
+## P23 UF5 – 88 m² totales, 1 dorm
+- **Superficie:** no hay tipología de 88 m² en los avisos. Supuse 32% de exterior (28 m²) por la tendencia de Torre I (27–35%) → homogeneizado **77,2 m²**. Dato a reemplazar por el real.
+- **Referencias cercanas:** 61 m² promedian 6.610 USD/m² homog. (3 avisos) y 114 m² promedian 5.998 (2 avisos). Interpolando, 88 m² quedaría en ~6.300.
+- **Valor:** 77,2 × 6.397 = **USD 491 k** (promedio); × 6.350 = **488 k** (mediana).
+- **Tasación anterior 550–590 k** = 7.161–7.682 USD/m² homog.: 12–20% por encima de lo publicado en Torre I y por encima incluso de Harbour Tower (7.450). Es la unidad con peor base: sin comparable directo y con exterior supuesto.
+- **Cocheras:** sin confirmar; el rango sube si trae cochera.
+
+## P20 UF9 – 114 m² totales, 1 dorm + den
+- **Superficie:** 77 cubiertos + 37 exterior (tipología de 114 m² en Torre I) → homogeneizado **99,2 m²**.
+- **Comparables directos:** 60472681 (piso 18, USD 590.000) y 59639014 (piso 21, USD 600.000), ambos 114 m² (77 + 37), sin cochera = 5.948 y 6.048 USD/m² homog. → **USD 595 k** promedio.
+- **Por m² de Torre I:** 99,2 × 6.397 = **USD 635 k**; × 6.350 = **630 k**.
+- **Tasación anterior 650–680 k** = 6.552–6.855 USD/m² homog.: 9–14% sobre los comparables directos y 2–8% sobre Torre I. Excluí el aviso de USD 667.500 (69 + 45) por piscina privada.
+- **Cocheras:** los comparables directos no las incluyen; si la unidad tiene, suma aparte.
+
+## Resumen
+| Unidad | Tasación anterior | Rango por publicación (comparable directo → promedio Torre I) | Firmeza |
+|---|---|---|---|
+| P25 UF2 | 1,00–1,09 M | 950 k → 984 k | Media (1 comparable directo) |
+| P23 UF5 | 550–590 k | ~485–491 k | Baja (sin comparable, exterior supuesto) |
+| P20 UF9 | 650–680 k | 595 k → 635 k | Media (2 comparables directos) |
+
+## Efecto de las cocheras (USD 50.000 cada una, a confirmar)
+El Excel tiene el parámetro `Resumen!B3` (50.000). Descuenta ese valor por cochera de cada aviso y calcula el USD/m² "sin cochera". Es un valor de referencia del usuario; el aviso 56297118 también ofrece la cochera aparte a 50 mil, pero conviene confirmarlo con avisos de cocheras sueltas de la zona.
+
+| Referencia (homog., sin cochera) | Promedio | Mediana |
+|---|---|---|
+| Osten Torre I | 6.029 | 5.904 |
+| Osten Torre II | 6.472 | 6.361 |
+| Harbour Tower | 6.967 | 6.798 |
+| PM usados 2 amb | 5.321 | 4.982 |
+
+Valor de cada unidad **sin cochera** (si trae cochera(s), sumar 50 mil por cada una):
+| Unidad | Promedio Torre I | Mediana Torre I | Comparable directo sin cochera |
+|---|---|---|---|
+| P25 UF2 | 927 k | 908 k | 850 k (950 k − 2 cocheras) = 5.527 USD/m² homog. |
+| P23 UF5 | 463 k | 453 k | sin comparable |
+| P20 UF9 | 598 k | 586 k | 595 k (sin cochera en el aviso) |
+
+Con las cocheras descontadas, P25 baja de ~984 k a ~927 k y P23 de ~491 k a ~463 k: la brecha contra la tasación anterior (que no sé si incluye cocheras) se agranda. P20 casi no cambia porque sus comparables directos no tienen cochera. Antes de cerrar un rango hay que confirmar si cada unidad trae cochera(s) y si la tasación anterior las incluía.
+
+## Limitaciones
+- Los 55 avisos de Zonaprop los relevó otra sesión; no los verifiqué uno por uno, y 6 no traen link. Zonaprop me bloqueó las fichas con un desafío de Cloudflare.
+- Duplicados probables (58737132, 60500117, 58832806) quedaron en "No" para no contarlos dos veces; si son unidades distintas, el promedio cambia poco.
+- RE/MAX (403) y MercadoLibre (verificación de cuenta) no se pudieron leer. GNV Group desarrolla y vende Osten Tower I y II; sus sitios no publican precios.
+- Son precios pedidos; el cierre suele quedar por debajo.
