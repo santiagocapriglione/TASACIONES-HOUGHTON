@@ -23,7 +23,7 @@ En Torre I el exterior pesa ~30% del total (47 m² = 33 + 14; 123 m² = 80 + 43;
 - **Cocheras:** sin confirmar. El comparable tiene 2 incluidas (≈100 mil): sin cochera queda ~850 k; ver sección de cocheras.
 
 ## P23 UF5 – 88 m² totales, 1 dorm
-- **Superficie:** no hay tipología de 88 m² en los avisos. Supuse 32% de exterior (28 m²) por la tendencia de Torre I (27–35%) → homogeneizado **77,2 m²**. Dato a reemplazar por el real.
+- **Superficie:** no hay tipología de 88 m² en los avisos. Supuse 32% de exterior (28 m²) por la tendencia de Torre I (27–35%) → homogeneizado **76,8 m²**. Dato a reemplazar por el real.
 - **Referencias cercanas:** 61 m² promedian 6.610 USD/m² homog. (3 avisos) y 114 m² promedian 5.998 (2 avisos). Interpolando, 88 m² quedaría en ~6.300.
 - **Valor:** 77,2 × 6.397 = **USD 491 k** (promedio); × 6.350 = **488 k** (mediana).
 - **Tasación anterior 550–590 k** = 7.161–7.682 USD/m² homog.: 12–20% por encima de lo publicado en Torre I y por encima incluso de Harbour Tower (7.450). Es la unidad con peor base: sin comparable directo y con exterior supuesto.
@@ -61,6 +61,30 @@ Valor de cada unidad **sin cochera** (si trae cochera(s), sumar 50 mil por cada 
 | P20 UF9 | 598 k | 586 k | 595 k (sin cochera en el aviso) |
 
 Con las cocheras descontadas, P25 baja de ~984 k a ~927 k y P23 de ~491 k a ~463 k: la brecha contra la tasación anterior (que no sé si incluye cocheras) se agranda. P20 casi no cambia porque sus comparables directos no tienen cochera. Antes de cerrar un rango hay que confirmar si cada unidad trae cochera(s) y si la tasación anterior las incluía.
+
+## Comparación por piso (misma torre, piso y tamaño más cercanos)
+Hoja `Por piso (Torre I)` del Excel. De los 21 avisos de Torre I, **solo 9 informan el piso**; hay que completar el piso de los demás (está en cada ficha de Zonaprop) para afinar. USD/m² homogeneizado, sin cochera (50 mil c/u):
+
+| Piso | m² | USD/m² sin cochera | Aviso |
+|---|---|---|---|
+| 25 | 47 | 7.548 | 58737132 (duplicado probable) |
+| 23 | 173 | 5.527 | 59925359 (2 cocheras) |
+| 22 | 61 | 6.367 / 6.723 / 6.742 | 60435369, 60741340, 60740766 |
+| 21 | 114 | 6.048 | 59639014 |
+| 18 | 114 | 5.948 | 60472681 |
+| 10 | 123 | 5.860 | 60138530 (1 cochera) |
+
+**Gradiente por piso:** el único par comparable (114 m², piso 18 vs 21) da +1,7% en 3 pisos, ≈0,56% por piso. Es un supuesto con una sola observación (parámetro editable en la hoja).
+
+| Unidad | Piso | Comparable más cercano | Valor sin cochera | Con 1 cochera | Con 2 cocheras | Tasación anterior |
+|---|---|---|---|---|---|---|
+| P25 UF2 | 25 | 59925359: 173 m², piso 23 → 5.527/m², ajustado a piso 25 = 5.589 | **~860 k** | ~910 k | ~960 k | 1,00–1,09 M |
+| P20 UF9 | 20 | 59639014 (piso 21, 6.048) y 60472681 (piso 18, 5.948), mismo tamaño | **~597 k** | ~647 k | ~697 k | 650–680 k |
+| P23 UF5 | 23 | sin aviso de ~88 m²; interpolado entre 61 m² (piso 22) y 114 m² (pisos 18–21) = 6.298 | **~484 k** | ~534 k | ~584 k | 550–590 k |
+
+- Lo que cambia respecto de la comparación general: con piso y tamaño iguales, la tasación anterior de **P20 (650–680 k) coincide con una unidad que trae 1 cochera** (647 k), y la de **P25 (1,00–1,09 M) queda cerca de la unidad con 2 cocheras** (960 k) pero ~4–14% arriba. **P23 (550–590 k) solo se justifica con 2 cocheras** (584 k).
+- Entonces la pregunta clave es cuántas cocheras tiene cada unidad y si la tasación anterior las incluía.
+- No sé qué hizo Duet ni con qué criterio; si me pasás su tasación o su método, la cruzo con esta.
 
 ## Limitaciones
 - Los 55 avisos de Zonaprop los relevó otra sesión; no los verifiqué uno por uno, y 6 no traen link. Zonaprop me bloqueó las fichas con un desafío de Cloudflare.
