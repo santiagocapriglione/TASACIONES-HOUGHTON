@@ -107,6 +107,22 @@ Hojas `Por franja de piso` y `Base por piso` del Excel (fórmulas sobre los avis
 - Mi cuadro excluye el monoambiente de piso 25 (duplicado probable); la otra sesión lo incluyó y le da 6.600 de promedio en 20+.
 - **Cocheras (dato de la otra sesión, no verificado):** un aviso de Osten II vende la cochera aparte a USD 50.000; en Argenprop hay 17 cocheras sueltas en Puerto Madero (19/12) con promedio 39.900 y mediana 38.000, y las de edificios nuevos están más arriba (47.000 en Torres Art María y Camila O'Gorman; 58.000 en SLS). Rango sugerido para Osten: 45–55 mil.
 
+## Torre I vs Torre II por franja de piso
+Hoja `Torre I vs Torre II` del Excel (fórmulas sobre `Base por piso`). USD/m² homogeneizado; diferencia = Torre II − Torre I.
+
+| Franja | Avisos I / II | Promedio 60% (I → II) | Dif. | Mediana 60% (I → II) | Dif. | Promedio 40% (I → II) | Prom. 60% sin cochera (I → II) |
+|---|---|---|---|---|---|---|---|
+| 1–11 | 1 / 3 | 6.333 → 6.124 | −208 (−3,3%) | 6.333 → 6.290 | −43 (−0,7%) | 6.893 → 6.409 | 5.860 → 6.124 |
+| 12–19 | 1 / 0 | 5.948 → s/d | – | – | – | 6.427 → s/d | 5.948 → s/d |
+| **20+** | **5 / 5** | **6.411 → 7.393** | **+981 (+15,3%)** | **6.367 → 7.219** | **+852 (+13,4%)** | 6.895 → 7.659 (+11,1%) | 6.281 → 7.076 (+12,7%) |
+| sin piso | 7 / 9 | 6.460 → 6.441 | −19 (−0,3%) | 6.522 → 6.701 | +179 (+2,7%) | 6.964 → 6.691 | 5.884 → 6.252 |
+| Todos | 14 / 17 | 6.397 → 6.665 | +268 (+4,2%) | 6.350 → 6.819 | +470 (+7,4%) | 6.896 → 6.926 (+0,4%) | 6.029 → 6.472 (+7,4%) |
+
+- En pisos altos (20+) Torre II publica ~13–15% más caro por m² que Torre I al 60%, y ~9–11% al 40%. En pisos bajos y sin piso, casi no hay diferencia.
+- Torre II es **en pozo** (entrega prevista dic-2028); Torre I figura con entrega prevista a fines de 2026 (que ya esté terminada no está verificado). Precio de pozo y precio de unidad entregada no son equivalentes.
+- Hay **pocos avisos por franja** (1 en Torre I para 1–11 y 12–19). Además la franja 20+ de Torre II incluye 3 y 4 ambientes y la de Torre I es mayormente monoambientes: parte de la brecha es mezcla de tipologías.
+- Pendiente: sumar el barrido ampliado de Harbour Tower cuando llegue.
+
 ## Limitaciones
 - Los 55 avisos de Zonaprop los relevó otra sesión; no los verifiqué uno por uno, y 6 no traen link. Zonaprop me bloqueó las fichas con un desafío de Cloudflare.
 - Duplicados probables (58737132, 60500117, 58832806) quedaron en "No" para no contarlos dos veces; si son unidades distintas, el promedio cambia poco.
