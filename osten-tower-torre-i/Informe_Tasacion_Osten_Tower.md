@@ -9,7 +9,7 @@ Camila O'Gorman 430, Puerto Madero. Unidades tasadas. Excel: `Tasacion_Osten_Tow
 |---|---|---|---|---|
 | **Osten Torre I** | 14 de 21 | 5.589 / 5.533 | 8.173 / 8.235 | **6.397 / 6.350** |
 | Osten Torre II (en obra, referencia) | 17 de 18 | 6.201 / 6.250 | 7.516 / 7.577 | 6.665 / 6.819 |
-| Harbour Tower (mismo distrito) | 7 de 10 | 7.094 / 7.143 | 8.073 / 8.081 | 7.450 / 7.491 |
+| Harbour Tower (**solo dato de referencia, no comparable**) | 25 de 32 | 6.781 / 6.689 | 7.683 / 7.500 | 7.112 / 7.035 |
 | Puerto Madero usados, 2 amb | 5 de 6 | 5.837 / 5.593 | 6.267 / 5.772 | 5.997 / 5.772 |
 | Zona Argenprop (solo cubierto) | 28 de 114 | – | 5.764 / 5.413 | – |
 
@@ -26,7 +26,7 @@ En Torre I el exterior pesa ~30% del total (47 m² = 33 + 14; 123 m² = 80 + 43;
 - **Superficie:** no hay tipología de 88 m² en los avisos. Supuse 32% de exterior (28 m²) por la tendencia de Torre I (27–35%) → homogeneizado **76,8 m²**. Dato a reemplazar por el real.
 - **Referencias cercanas:** 61 m² promedian 6.610 USD/m² homog. (3 avisos) y 114 m² promedian 5.998 (2 avisos). Interpolando, 88 m² quedaría en ~6.300.
 - **Valor:** 77,2 × 6.397 = **USD 491 k** (promedio); × 6.350 = **488 k** (mediana).
-- **Tasación anterior 550–590 k** = 7.161–7.682 USD/m² homog.: 12–20% por encima de lo publicado en Torre I y por encima incluso de Harbour Tower (7.450). Es la unidad con peor base: sin comparable directo y con exterior supuesto.
+- **Tasación anterior 550–590 k** = 7.161–7.682 USD/m² homog.: 12–20% por encima de lo publicado en Torre I. Es la unidad con peor base: sin comparable directo y con exterior supuesto.
 - **Cocheras:** sin confirmar; el rango sube si trae cochera.
 
 ## P20 UF9 – 114 m² totales, 1 dorm + den
@@ -50,7 +50,6 @@ El Excel tiene el parámetro `Resumen!B3` (50.000). Descuenta ese valor por coch
 |---|---|---|
 | Osten Torre I | 6.029 | 5.904 |
 | Osten Torre II | 6.472 | 6.361 |
-| Harbour Tower | 6.967 | 6.798 |
 | PM usados 2 amb | 5.321 | 4.982 |
 
 Valor de cada unidad **sin cochera** (si trae cochera(s), sumar 50 mil por cada una):
@@ -98,9 +97,6 @@ Hojas `Por franja de piso` y `Base por piso` del Excel (fórmulas sobre los avis
 | Osten II | 1–11 | 3 | 6.124 / 6.290 | 6.409 / 6.528 | 6.124 / 6.290 |
 | Osten II | 20+ | 5 | 7.393 / 7.219 | 7.659 / 7.449 | 7.076 / 7.219 |
 | Osten II | sin piso | 9 | 6.441 / 6.701 | 6.691 / 6.989 | 6.252 / 6.186 |
-| Harbour Tower | 12–19 | 3 | 6.640 / 6.798 | 6.775 / 6.944 | 6.345 / 6.150 |
-| Harbour Tower | 20+ | 2 | 7.844 | 8.076 | 7.034 |
-| Harbour Tower | sin piso | 2 | 8.273 | 8.519 | 7.833 |
 
 - Pocos avisos por franja: es orientativo. En Torre I, 20+ casi no tiene 3 ambientes (solo piso 21 y 23); el resto son monoambientes, que publican más caro por m².
 - La franja 20+ de Torre I (6.411 prom.) queda por encima de las franjas bajas (5.948 y 6.333, un aviso cada una): hay prima por altura, pero con 1 aviso en las franjas bajas no se puede medir bien.
@@ -121,7 +117,7 @@ Hoja `Torre I vs Torre II` del Excel (fórmulas sobre `Base por piso`). USD/m² 
 - En pisos altos (20+) Torre II publica ~13–15% más caro por m² que Torre I al 60%, y ~9–11% al 40%. En pisos bajos y sin piso, casi no hay diferencia.
 - Torre II es **en pozo** (entrega prevista dic-2028); Torre I está **en construcción avanzada y empieza a entregarse en 2027**. Ninguna de las dos está entregada: son precios de unidades a entregar, y Torre I es más cercana a la entrega.
 - Hay **pocos avisos por franja** (1 en Torre I para 1–11 y 12–19). Además la franja 20+ de Torre II incluye 3 y 4 ambientes y la de Torre I es mayormente monoambientes: parte de la brecha es mezcla de tipologías.
-- Pendiente: sumar el barrido ampliado de Harbour Tower cuando llegue.
+- Harbour Tower (32 avisos de Zonaprop, 19/12) figura como **dato de referencia** en su hoja del Excel y en `datos/`, pero **no se usa como comparable** ni entra en esta comparación ni en la de pisos (criterio del usuario). Referencia: homog. 60% prom. 7.112 / med. 7.035; pisos 20+ prom. 8.012 / med. 7.930 (cálculo de la otra sesión, no verificado).
 
 ## Limitaciones
 - Los 55 avisos de Zonaprop los relevó otra sesión; no los verifiqué uno por uno, y 6 no traen link. Zonaprop me bloqueó las fichas con un desafío de Cloudflare.
