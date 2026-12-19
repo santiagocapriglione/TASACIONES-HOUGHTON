@@ -86,6 +86,27 @@ Hoja `Por piso (Torre I)` del Excel. De los 21 avisos de Torre I, **solo 9 infor
 - Entonces la pregunta clave es cuántas cocheras tiene cada unidad y si la tasación anterior las incluía.
 - No sé qué hizo Duet ni con qué criterio; si me pasás su tasación o su método, la cruzo con esta.
 
+## Barrido por franja de piso
+Hojas `Por franja de piso` y `Base por piso` del Excel (fórmulas sobre los avisos "Promedia = Sí", sin duplicados probables ni usados de PM). USD/m² homogeneizado con exterior al 60% y al 40%; "sin cochera" descuenta 50 mil por cochera incluida.
+
+| Edificio | Piso | Avisos | 60% prom. / med. | 40% prom. / med. | 60% sin cochera prom. / med. |
+|---|---|---|---|---|---|
+| Osten I | 1–11 | 1 | 6.333 / 6.333 | 6.893 / 6.893 | 5.860 / 5.860 |
+| Osten I | 12–19 | 1 | 5.948 / 5.948 | 6.427 / 6.427 | 5.948 / 5.948 |
+| Osten I | 20+ | 5 | 6.411 / 6.367 | 6.895 / 6.855 | 6.281 / 6.367 |
+| Osten I | sin piso | 7 | 6.460 / 6.522 | 6.964 / 7.099 | 5.884 / 5.577 |
+| Osten II | 1–11 | 3 | 6.124 / 6.290 | 6.409 / 6.528 | 6.124 / 6.290 |
+| Osten II | 20+ | 5 | 7.393 / 7.219 | 7.659 / 7.449 | 7.076 / 7.219 |
+| Osten II | sin piso | 9 | 6.441 / 6.701 | 6.691 / 6.989 | 6.252 / 6.186 |
+| Harbour Tower | 12–19 | 3 | 6.640 / 6.798 | 6.775 / 6.944 | 6.345 / 6.150 |
+| Harbour Tower | 20+ | 2 | 7.844 | 8.076 | 7.034 |
+| Harbour Tower | sin piso | 2 | 8.273 | 8.519 | 7.833 |
+
+- Pocos avisos por franja: es orientativo. En Torre I, 20+ casi no tiene 3 ambientes (solo piso 21 y 23); el resto son monoambientes, que publican más caro por m².
+- La franja 20+ de Torre I (6.411 prom.) queda por encima de las franjas bajas (5.948 y 6.333, un aviso cada una): hay prima por altura, pero con 1 aviso en las franjas bajas no se puede medir bien.
+- Mi cuadro excluye el monoambiente de piso 25 (duplicado probable); la otra sesión lo incluyó y le da 6.600 de promedio en 20+.
+- **Cocheras (dato de la otra sesión, no verificado):** un aviso de Osten II vende la cochera aparte a USD 50.000; en Argenprop hay 17 cocheras sueltas en Puerto Madero (19/12) con promedio 39.900 y mediana 38.000, y las de edificios nuevos están más arriba (47.000 en Torres Art María y Camila O'Gorman; 58.000 en SLS). Rango sugerido para Osten: 45–55 mil.
+
 ## Limitaciones
 - Los 55 avisos de Zonaprop los relevó otra sesión; no los verifiqué uno por uno, y 6 no traen link. Zonaprop me bloqueó las fichas con un desafío de Cloudflare.
 - Duplicados probables (58737132, 60500117, 58832806) quedaron en "No" para no contarlos dos veces; si son unidades distintas, el promedio cambia poco.
