@@ -119,7 +119,7 @@ Hoja `Torre I vs Torre II` del Excel (fórmulas sobre `Base por piso`). USD/m² 
 | Todos | 14 / 17 | 6.397 → 6.665 | +268 (+4,2%) | 6.350 → 6.819 | +470 (+7,4%) | 6.896 → 6.926 (+0,4%) | 6.029 → 6.472 (+7,4%) |
 
 - En pisos altos (20+) Torre II publica ~13–15% más caro por m² que Torre I al 60%, y ~9–11% al 40%. En pisos bajos y sin piso, casi no hay diferencia.
-- Torre II es **en pozo** (entrega prevista dic-2028); Torre I figura con entrega prevista a fines de 2026 (que ya esté terminada no está verificado). Precio de pozo y precio de unidad entregada no son equivalentes.
+- Torre II es **en pozo** (entrega prevista dic-2028); Torre I está **en construcción avanzada y empieza a entregarse en 2027**. Ninguna de las dos está entregada: son precios de unidades a entregar, y Torre I es más cercana a la entrega.
 - Hay **pocos avisos por franja** (1 en Torre I para 1–11 y 12–19). Además la franja 20+ de Torre II incluye 3 y 4 ambientes y la de Torre I es mayormente monoambientes: parte de la brecha es mezcla de tipologías.
 - Pendiente: sumar el barrido ampliado de Harbour Tower cuando llegue.
 
