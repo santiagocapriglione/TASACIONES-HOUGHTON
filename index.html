@@ -643,7 +643,13 @@
     <!-- AGENTE -->
     <div class="fsec">
       <div class="slbl">Agente</div>
-      <div class="field"><label>Nombre</label><input id="f-agente" value="" placeholder="Nombre del agente (vacío = Houghton Propiedades)"></div>
+      <div class="field"><label>Agente</label>
+        <select id="f-agente-sel" onchange="sync()">
+          <option value="houghton">Houghton Propiedades (sin agente)</option>
+          <option value="santiago">Santiago Capriglione</option>
+          <option value="otro">Otro agente…</option>
+        </select></div>
+      <div class="field" id="f-agente-wrap" style="display:none;"><label>Nombre del agente</label><input id="f-agente" value="" placeholder="Nombre y apellido" oninput="sync()"></div>
       <div class="fr2">
         <div class="field"><label>Matrícula</label><input id="f-mat" value="CPI 5710 · CMCPSI 6703"></div>
         <div class="field"><label>Fecha</label><input id="f-fecha" value=""></div>
@@ -975,6 +981,14 @@ function syncQty(inp) {
   sync();
 }
 
+// Nombre que firma el informe: '' = Houghton Propiedades (sin agente). La matrícula de Houghton sale siempre.
+function agenteNombre(){
+  const sel = g('f-agente-sel') ? g('f-agente-sel').value : 'houghton';
+  if (sel === 'santiago') return 'Santiago Capriglione';
+  if (sel === 'otro') return (g('f-agente').value || '').trim();
+  return '';
+}
+
 function sync() {
   const dir    = g('f-dir').value;
   const piso   = g('f-piso').value;
@@ -995,8 +1009,9 @@ function sync() {
   const pp      = gv('f-pp'), pc2 = gv('f-pc2');
   const compd   = g('f-compd').value;
   const c1=g('f-c1').value, c2=g('f-c2').value, c3=g('f-c3').value, c4=g('f-c4').value;
-  const agente  = (g('f-agente').value || '').trim() || 'Houghton Propiedades';
-  const agenteFoot = (g('f-agente').value || '').trim() || 'Asesor en Bienes Raíces';
+  const agente  = agenteNombre() || 'Houghton Propiedades';
+  const agenteFoot = agenteNombre() || 'Asesor en Bienes Raíces';
+  g('f-agente-wrap').style.display = (g('f-agente-sel').value === 'otro') ? '' : 'none';
   const mat     = g('f-mat').value;
   const fecha   = g('f-fecha').value;
   const rebaja  = gv('f-rebaja');
@@ -1445,7 +1460,7 @@ function syncVias(){
                                  ' · ' + (g('f-barrio')?.value || '');
   const fAg = document.querySelector('#pg-ftr-vias span span + span, #pg-ftr-vias span > span:last-child');
   const fSpans = document.querySelectorAll('#pg-ftr-vias > span:first-child span');
-  if (fSpans.length) fSpans[fSpans.length-1].textContent = ((g('f-agente')?.value || '').trim() || 'Asesor en Bienes Raíces');
+  if (fSpans.length) fSpans[fSpans.length-1].textContent = (agenteNombre() || 'Asesor en Bienes Raíces');
   const V = calcVias();
   const sgn = p => (p > 0 ? '+' : '') + Math.round(p) + ' %';
 
@@ -1583,7 +1598,7 @@ function syncComparables() {
   const hdr = document.getElementById('p-hdr-comp');
   const ag  = document.getElementById('p-agente-comp');
   if (hdr) hdr.textContent = document.getElementById('f-dir')?.value + ' · ' + document.getElementById('f-barrio')?.value;
-  if (ag)  ag.textContent  = ((document.getElementById('f-agente')?.value || '').trim() || 'Asesor en Bienes Raíces');
+  if (ag)  ag.textContent  = (agenteNombre() || 'Asesor en Bienes Raíces');
 
   const cards = document.getElementById('p-comp-cards');
   if (!cards) return;
@@ -1657,6 +1672,10 @@ function setEstado(st){
     if (!el) return;
     if (el.type === 'checkbox') el.checked = !!val; else el.value = val;
   });
+  if (!('f-agente-sel' in st.campos) && g('f-agente-sel')) {
+    const nm = (st.campos['f-agente'] || '').trim();
+    g('f-agente-sel').value = (nm === 'Santiago Capriglione') ? 'santiago' : (nm ? 'otro' : 'houghton');
+  }
   Object.entries(st.qty || {}).forEach(([cbId, val]) => {
     const cb = document.getElementById(cbId);
     const qi = cb?.closest('.acb')?.querySelector('.acb-qty');
