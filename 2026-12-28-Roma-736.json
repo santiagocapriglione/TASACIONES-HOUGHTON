@@ -46,7 +46,7 @@
   "acb-despensa": false,
   "acb-dorm": true,
   "acb-suite": true,
-  "acb-bano": false,
+  "acb-bano": true,
   "acb-toilette": true,
   "acb-balcon": false,
   "acb-balconaterr": false,
@@ -122,7 +122,7 @@
  "qty": {
   "acb-dorm": "4",
   "acb-suite": "1",
-  "acb-bano": "",
+  "acb-bano": "3",
   "acb-toilette": "1",
   "acb-balcon": "",
   "acb-balconaterr": "",
