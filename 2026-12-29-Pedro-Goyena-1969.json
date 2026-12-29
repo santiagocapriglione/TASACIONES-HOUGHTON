@@ -53,24 +53,24 @@
   "acb-garage": true,
   "f-condicion-on": true,
   "f-condicion": "Lote propio de 300 m² · casi todo en planta baja · dormitorio y baño en planta alta · techo de tejas · jardín",
-  "f-pp": 1194,
-  "f-pc2": 920,
-  "f-compd": 30,
+  "f-pp": 1190,
+  "f-pc2": 922,
+  "f-compd": 44,
   "f-c1-on": true,
   "f-c1-lbl": "Portales relevados (Zonaprop, RE/MAX)",
   "f-c1": 2,
   "f-c2-on": true,
   "f-c2-lbl": "Casas cargadas en el análisis",
-  "f-c2": 55,
+  "f-c2": 81,
   "f-c3-on": true,
   "f-c3-lbl": "Comparables que compiten",
-  "f-c3": 30,
+  "f-c3": 44,
   "f-c4-on": true,
-  "f-c4-lbl": "Publicadas por debajo de USD 159.000",
-  "f-c4": 10,
-  "f-a-p25": 928,
-  "f-a-med": 1053,
-  "f-a-p75": 1094,
+  "f-c4-lbl": "Publicadas por debajo de USD 155.000",
+  "f-c4": 14,
+  "f-a-p25": 957,
+  "f-a-med": 1028,
+  "f-a-p75": 1081,
   "f-b-p25": "0",
   "f-b-med": "0",
   "f-b-p75": "0",
@@ -78,15 +78,15 @@
   "f-margen-pub": "4.80",
   "f-pedido": "0",
   "s0-name": "Promedio publicación",
-  "s0-usd": 966,
+  "s0-usd": 968,
   "s1-name": "Promedio cierre",
-  "s1-usd": 920,
+  "s1-usd": 922,
   "s2-name": "Competitivo 1",
-  "s2-usd": 1084,
+  "s2-usd": 1095,
   "s3-name": "Competitivo 2",
-  "s3-usd": 973,
+  "s3-usd": 1000,
   "s4-name": "Competitivo 3",
-  "s4-usd": 862,
+  "s4-usd": 872,
   "s5-name": "Estrella ★",
   "s5-usd": 794,
   "en-cons": "Mayor plazo, mayor margen de negociación",
@@ -96,17 +96,17 @@
   "en-alta": "Alta demanda inicial · venta rápida garantizada",
   "ed-alta": "< 20 días · Excelente cantidad de interesados · +60 visualizaciones",
   "f-rebaja": "5",
-  "f-analisis": "METODOLOGÍA — Relevamiento del 29/12/2026 de casas en venta en Castelar Norte (Zonaprop y RE/MAX), casi todas a menos de 500 m de la casa. Se cargaron 55 y compiten 30: las que, por precio, metros y estado, un comprador puede elegir en lugar de esta. No se cuentan las mucho mejores y más caras. El cálculo es por USD/m² cubierto sobre 151 m².\n\nMERCADO — Las 30 que compiten piden en promedio USD 966/m² (USD 146.000 para estos metros). Ese número queda bajo porque incluye casas bastante más grandes, que por metro salen menos, y otras con lotes más chicos.\n\nLAS MÁS PARECIDAS — Entre las 11 de 130 a 190 m² con lote de 230 m² o más, la mediana ronda los USD 1.053/m²: USD 159.000. La referencia más directa es Pedro Goyena 1871: 182 m², lote de 300 m², a modernizar, publicada en USD 168.900. En Navarro 1200 hay otra de 147 m², ideal para modernizar, en USD 145.000. Ambas quedan algo por debajo; en el otro extremo, Zapiola al 1500 (161 m²) pide USD 169.000 y Avellaneda 1215 (159 m²), USD 170.000.\n\nVALOR — Se sugiere publicar en USD 159.000. Con la diferencia habitual entre publicación y cierre (4,8%), la operación rondaría USD 151.000. Es el valor del medio de las casas parecidas; no se aplicó una quita aparte por estar frente a un colegio, algo que puede pesar en la negociación.",
+  "f-analisis": "METODOLOGÍA — Relevamiento del 29/12/2026 de casas en venta en Castelar Norte (Zonaprop y RE/MAX), hasta unos 900 m de la casa. Se cargaron 81 y compiten 44: las que, por precio, metros y estado, un comprador puede elegir en lugar de esta. No se cuentan las mucho mejores y más caras, las que piden un precio muy alto por m², las obras sin terminar ni los avisos repetidos. El cálculo es por USD/m² cubierto sobre 151 m².\n\nMERCADO — Las 44 que compiten piden en promedio USD 968/m² (USD 146.000 para estos metros). Ese número queda bajo porque incluye casas bastante más grandes, que por metro salen menos, y otras con lotes más chicos.\n\nLAS MÁS PARECIDAS — Entre las 13 de 130 a 190 m² con lote de 230 m² o más, la mediana es USD 1.028/m²: USD 155.000. Por debajo están Navarro 1200 (147 m², ideal para modernizar) en USD 145.000, Alem 1681 (141 m²) en USD 140.000 y República de Eslovenia 1500 (180 m²) en USD 138.000. Por encima, con más metros: Pedro Goyena 1871 (182 m², lote de 300 m², a modernizar) pide USD 168.900, Zapiola al 1500 (161 m²) USD 169.000 y Avellaneda 1215 (159 m²) USD 170.000.\n\nVALOR — Se sugiere publicar en USD 155.000. Con la diferencia habitual entre publicación y cierre (4,8%), la operación rondaría USD 148.000. Es el valor del medio de las casas parecidas; no se aplicó una quita aparte por estar frente a un colegio, algo que puede pesar en la negociación.",
   "f-agente": "",
   "f-mat": "CPI 5710 · CMCPSI 6703",
   "f-fecha": "29/12/2026",
   "f-dosvias-on": false,
-  "f-pt": 966,
-  "s0-n": 30,
-  "s1-n": 6,
-  "s2-n": 8,
-  "s3-n": 6,
-  "s4-n": 10,
+  "f-pt": 968,
+  "s0-n": 44,
+  "s1-n": 5,
+  "s2-n": 17,
+  "s3-n": 9,
+  "s4-n": 8,
   "s5-n": 1,
   "f-rango-desde": "s0",
   "f-rango-hasta": "s2",
@@ -114,10 +114,10 @@
   "f-relato": "La casa de Pedro Goyena 1969 es un chalet de techo de tejas en Castelar Norte, sobre un lote propio de 300 m². Se entra por un jardín al frente, con la cochera cubierta a un costado. El living, con hogar, se abre al comedor y recibe luz por ventanas amplias. Casi toda la casa se resuelve en planta baja; arriba quedan una habitación y un baño, apartados del resto. Atrás espera lo mejor: un jardín amplio y verde, con lugar de sobra para disfrutar al aire libre. Es una casa de construcción tradicional, en buen estado, que invita a modernizarla a gusto. Ideal para una familia que quiere vivir en planta baja, con espacio propio, y que disfrute de un buen jardín. Valor sugerido de publicación: {VALOR}.",
   "f-valor-modo": "numero",
   "f-valor-esc": "medio",
-  "f-valor-manual": 159000,
+  "f-valor-manual": 155000,
   "f-version": "completa",
   "f-comp-modo": "debajo",
-  "f-comp-seg": 10,
+  "f-comp-seg": 14,
   "f-agente-sel": "houghton"
  },
  "qty": {
@@ -141,6 +141,24 @@
  "comparables": [
   {
    "id": 1,
+   "titulo": "Navarro 2000 · USD 115.000 · 169 m² cub. · USD 680/m² cub.",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-5-amb-a-refaccionar-apto-credito-en-castelar-60149395.html",
+   "precio": 115000,
+   "m2": 169,
+   "etiqueta": "Compite",
+   "vs": "barato"
+  },
+  {
+   "id": 2,
+   "titulo": "Carlos Casares 1700 · USD 150.000 · 205 m² cub. · USD 732/m² cub.",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-venta-casa-en-castelar-norte-60995624.html",
+   "precio": 150000,
+   "m2": 205,
+   "etiqueta": "Compite",
+   "vs": "barato"
+  },
+  {
+   "id": 3,
    "titulo": "República de Eslovenia 1500 · USD 138.000 · 180 m² cub. · USD 767/m² cub.",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-venta-casa-4-amb-depto-3-amb-castelar-cerca-alem-60995637.html",
    "precio": 138000,
@@ -149,7 +167,16 @@
    "vs": "barato"
   },
   {
-   "id": 2,
+   "id": 4,
+   "titulo": "Zapiola al 1500 · USD 209.000 · 267 m² cub. · USD 783/m² cub.",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-6-ambientes-piscina-lista-para-mudarse-60938790.html",
+   "precio": 209000,
+   "m2": 267,
+   "etiqueta": "Compite",
+   "vs": "caro"
+  },
+  {
+   "id": 5,
    "titulo": "Lobos 1200 · USD 150.000 · 189 m² cub. · USD 794/m² cub.",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-chalet-esquina-en-parque-ayerza-60381131.html",
    "precio": 150000,
@@ -158,7 +185,16 @@
    "vs": "barato"
   },
   {
-   "id": 3,
+   "id": 6,
+   "titulo": "Tucumán 1464 · USD 195.000 · 244 m² cub. · USD 799/m² cub.",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-en-venta-casa-con-pileta-y-galeria-apto-credito-60714016.html",
+   "precio": 195000,
+   "m2": 244,
+   "etiqueta": "Compite",
+   "vs": "caro"
+  },
+  {
+   "id": 7,
    "titulo": "Chivilcoy 1709 · USD 120.000 · 150 m² cub. · USD 800/m² cub.",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-en-venta-en-castelar-norte-58508377.html",
    "precio": 120000,
@@ -167,7 +203,16 @@
    "vs": "barato"
   },
   {
-   "id": 4,
+   "id": 8,
+   "titulo": "Jose Matias Zapiola 1585 · USD 220.000 · 268 m² cub. · USD 821/m² cub.",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-oportunidad-en-venta-casa-zona-residencial-60713982.html",
+   "precio": 220000,
+   "m2": 268,
+   "etiqueta": "Compite",
+   "vs": "caro"
+  },
+  {
+   "id": 9,
    "titulo": "José Matías Zapiola al 1500 · USD 210.000 · 254 m² cub. · USD 827/m² cub.",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-venta-casa-castelar-con-pileta-60960854.html",
    "precio": 210000,
@@ -176,7 +221,7 @@
    "vs": "caro"
   },
   {
-   "id": 5,
+   "id": 10,
    "titulo": "José Matías Zapiola 1700 · USD 199.000 · 240 m² cub. · USD 829/m² cub.",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-venta-casa-5-ambientes-430-m-sup2--castelar-norte-60994469.html",
    "precio": 199000,
@@ -185,7 +230,7 @@
    "vs": "caro"
   },
   {
-   "id": 6,
+   "id": 11,
    "titulo": "Machado al 1800 · USD 210.000 · 250 m² cub. · USD 840/m² cub.",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-venta-castelar-60433715.html",
    "precio": 210000,
@@ -194,7 +239,7 @@
    "vs": "caro"
   },
   {
-   "id": 7,
+   "id": 12,
    "titulo": "Azopardo 1832 · USD 170.000 · 200 m² cub. · USD 850/m² cub.",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-4-ambientes-con-parque-en-castelar-cod6260-59639222.html",
    "precio": 170000,
@@ -203,8 +248,8 @@
    "vs": "caro"
   },
   {
-   "id": 8,
-   "titulo": "LEANDRO N ALEM 2101 · USD 128.000 · 149 m² cub. · USD 859/m² cub.",
+   "id": 13,
+   "titulo": "Leandro N. Alem 2101 · USD 128.000 · 149 m² cub. · USD 859/m² cub.",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-venta-casa-4-ambientes-con-dos-cocheras-castelar-54231637.html",
    "precio": 128000,
    "m2": 149,
@@ -212,7 +257,7 @@
    "vs": "barato"
   },
   {
-   "id": 9,
+   "id": 14,
    "titulo": "Sarmiento 1794 · USD 125.000 · 145 m² cub. · USD 862/m² cub.",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-chalet-4-ambientes-en-la-mejor-ubicacion-de-castelar-59270317.html",
    "precio": 125000,
@@ -221,7 +266,7 @@
    "vs": "barato"
   },
   {
-   "id": 10,
+   "id": 15,
    "titulo": "Larralde (sin altura) · USD 175.000 · 200 m² cub. · USD 875/m² cub.",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-chalet-de-estilo-en-zona-residencial-de-castelar-56925918.html",
    "precio": 175000,
@@ -230,7 +275,7 @@
    "vs": "caro"
   },
   {
-   "id": 11,
+   "id": 16,
    "titulo": "Mercedes 1200 · USD 195.000 · 219 m² cub. · USD 890/m² cub.",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-chalet-5-ambientes-en-castelar-norte-58697915.html",
    "precio": 195000,
@@ -239,16 +284,7 @@
    "vs": "caro"
   },
   {
-   "id": 12,
-   "titulo": "Sarmiento 1785 · USD 125.000 · 140 m² cub. · USD 893/m² cub.",
-   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-castelar-norte-parque-ayerza-chalet-4-amb-53590660.html",
-   "precio": 125000,
-   "m2": 140,
-   "etiqueta": "Compite",
-   "vs": "barato"
-  },
-  {
-   "id": 13,
+   "id": 17,
    "titulo": "Lobos 1200 · USD 135.000 · 150 m² cub. · USD 900/m² cub.",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-venta-casa-4-ambientes-en-castelar-60912906.html",
    "precio": 135000,
@@ -257,7 +293,7 @@
    "vs": "barato"
   },
   {
-   "id": 14,
+   "id": 18,
    "titulo": "Pedro Goyena 1871 · USD 168.900 · 182 m² cub. · USD 928/m² cub.",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-oportunidad-casa-a-modernizar-3-amb-barrio-ayerza-c-58512477.html",
    "precio": 168900,
@@ -266,7 +302,16 @@
    "vs": "caro"
   },
   {
-   "id": 15,
+   "id": 19,
+   "titulo": "Marqués de Loreto 2400 · USD 220.000 · 232 m² cub. · USD 948/m² cub.",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-con-pileta-5-dormi-venta-castelar-apto-60868836.html",
+   "precio": 220000,
+   "m2": 232,
+   "etiqueta": "Compite",
+   "vs": "caro"
+  },
+  {
+   "id": 20,
    "titulo": "Nicolas Avellaneda 1285 · USD 210.000 · 220 m² cub. · USD 955/m² cub.",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-chalet-tradicional-en-castelar-norte-60381112.html",
    "precio": 210000,
@@ -275,7 +320,7 @@
    "vs": "caro"
   },
   {
-   "id": 16,
+   "id": 21,
    "titulo": "Sarmiento 2200 · USD 220.000 · 226 m² cub. · USD 973/m² cub.",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-chalet-tradicional-sobre-dos-lotes-avda-sarmiento-60381125.html",
    "precio": 220000,
@@ -284,7 +329,7 @@
    "vs": "caro"
   },
   {
-   "id": 17,
+   "id": 22,
    "titulo": "Navarro 1200 · USD 145.000 · 147 m² cub. · USD 986/m² cub.",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-venta-casa-4amb.-a-reciclar.-castelar-norte-58658507.html",
    "precio": 145000,
@@ -293,8 +338,17 @@
    "vs": "barato"
   },
   {
-   "id": 18,
-   "titulo": "ALEM 1681 · USD 140.000 · 141 m² cub. · USD 993/m² cub.",
+   "id": 23,
+   "titulo": "Lobos 1972 · USD 169.900 · 172 m² cub. · USD 988/m² cub.",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-venta-casa-multifamiliar-en-castelar-apto-credito-60773984.html",
+   "precio": 169900,
+   "m2": 172,
+   "etiqueta": "Compite",
+   "vs": "caro"
+  },
+  {
+   "id": 24,
+   "titulo": "Alem 1681 · USD 140.000 · 141 m² cub. · USD 993/m² cub.",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-venta-de-casa-4-ambientes-en-castelar-norte-60338016.html",
    "precio": 140000,
    "m2": 141,
@@ -302,16 +356,25 @@
    "vs": "barato"
   },
   {
-   "id": 19,
-   "titulo": "Nicolas Avellaneda al 1200 · USD 210.000 · 209 m² cub. · USD 1.005/m² cub.",
-   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-en-castelar-norte-61010682.html",
-   "precio": 210000,
-   "m2": 209,
+   "id": 25,
+   "titulo": "Sarmiento 1500 · USD 155.000 · 154 m² cub. · USD 1.006/m² cub.",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-venta-de-casa-4-amb-en-castelar-60352895.html",
+   "precio": 155000,
+   "m2": 154,
    "etiqueta": "Compite",
    "vs": "caro"
   },
   {
-   "id": 20,
+   "id": 26,
+   "titulo": "Alem 2526 · USD 185.000 · 180 m² cub. · USD 1.028/m² cub.",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-alem-2526-x203c--chalet-sobre-lote-de-10-x-35-59578774.html",
+   "precio": 185000,
+   "m2": 180,
+   "etiqueta": "Compite",
+   "vs": "caro"
+  },
+  {
+   "id": 27,
    "titulo": "José Matías Zapiola al 1500 · USD 169.000 · 161 m² cub. · USD 1.050/m² cub.",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-venta-casa-en-parque-ayerza-castelar-norte-jardin-60724849.html",
    "precio": 169000,
@@ -320,7 +383,16 @@
    "vs": "caro"
   },
   {
-   "id": 21,
+   "id": 28,
+   "titulo": "Munilla 2288 · USD 189.000 · 180 m² cub. · USD 1.050/m² cub.",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-en-venta-5-ambientes-castelar-58733799.html",
+   "precio": 189000,
+   "m2": 180,
+   "etiqueta": "Compite",
+   "vs": "caro"
+  },
+  {
+   "id": 29,
    "titulo": "Chivilcoy 1640 · USD 190.000 · 180 m² cub. · USD 1.056/m² cub.",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-chalet-en-venta-4-ambientes-en-castelar-norte-apto-60237234.html",
    "precio": 190000,
@@ -329,7 +401,7 @@
    "vs": "caro"
   },
   {
-   "id": 22,
+   "id": 30,
    "titulo": "Avellaneda 1215 · USD 170.000 · 159 m² cub. · USD 1.069/m² cub.",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-chalet-en-castelar-norte-60989637.html",
    "precio": 170000,
@@ -338,7 +410,16 @@
    "vs": "caro"
   },
   {
-   "id": 23,
+   "id": 31,
+   "titulo": "Florencio Sanchez 2000 · USD 140.000 · 130 m² cub. · USD 1.077/m² cub.",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-en-duplex-4-ambientes-en-castelar-51446775.html",
+   "precio": 140000,
+   "m2": 130,
+   "etiqueta": "Compite",
+   "vs": "barato"
+  },
+  {
+   "id": 32,
    "titulo": "Rodríguez Peña 1600 · USD 220.000 · 203 m² cub. · USD 1.084/m² cub.",
    "url": "https://www.remax.com.ar/listings/casa-venta-5-amb-castelar-apta-credito-lote-643-mt",
    "precio": 220000,
@@ -347,7 +428,7 @@
    "vs": "caro"
   },
   {
-   "id": 24,
+   "id": 33,
    "titulo": "Av. Rivadavia 19375 · USD 139.000 · 128 m² cub. · USD 1.086/m² cub.",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-chalet-4-ambientes-apto-credito-56182202.html",
    "precio": 139000,
@@ -356,7 +437,7 @@
    "vs": "barato"
   },
   {
-   "id": 25,
+   "id": 34,
    "titulo": "Mercedes 1234 · USD 175.000 · 160 m² cub. · USD 1.094/m² cub.",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-venta-en-block-2-propiedades-en-un-lote-60241898.html",
    "precio": 175000,
@@ -365,7 +446,7 @@
    "vs": "caro"
   },
   {
-   "id": 26,
+   "id": 35,
    "titulo": "Castelar Norte (sin altura) · USD 220.000 · 200 m² cub. · USD 1.100/m² cub.",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-re-tasada-casa-en-castelar-norte-excelente-ubicacion-59574255.html",
    "precio": 220000,
@@ -374,7 +455,34 @@
    "vs": "caro"
   },
   {
-   "id": 27,
+   "id": 36,
+   "titulo": "Florencio Sánchez 1800 · USD 220.000 · 200 m² cub. · USD 1.100/m² cub.",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-chalet-5-ambientes-con-parque-en-castelar-norte-59401094.html",
+   "precio": 220000,
+   "m2": 200,
+   "etiqueta": "Compite",
+   "vs": "caro"
+  },
+  {
+   "id": 37,
+   "titulo": "Tucumán 2200 · USD 130.000 · 118 m² cub. · USD 1.102/m² cub.",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-oportunidad-chalet-4-ambientes-con-cochera-castelar-47106210.html",
+   "precio": 130000,
+   "m2": 118,
+   "etiqueta": "Compite",
+   "vs": "barato"
+  },
+  {
+   "id": 38,
+   "titulo": "San Pedro 1283 · USD 199.000 · 180 m² cub. · USD 1.106/m² cub.",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-hermoso-chalet-amplio-y-luminoso-de-4-ambientes-en-el-60626404.html",
+   "precio": 199000,
+   "m2": 180,
+   "etiqueta": "Compite",
+   "vs": "caro"
+  },
+  {
+   "id": 39,
    "titulo": "Sarmiento 1600 · USD 169.500 · 150 m² cub. · USD 1.130/m² cub.",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-4-amb-con-fondo-y-garage-56874168.html",
    "precio": 169500,
@@ -383,7 +491,25 @@
    "vs": "caro"
   },
   {
-   "id": 28,
+   "id": 40,
+   "titulo": "Bouchardo 1804. caste · USD 125.000 · 110 m² cub. · USD 1.136/m² cub.",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-bouchardo-1804!-americana-4-ambientes-56182605.html",
+   "precio": 125000,
+   "m2": 110,
+   "etiqueta": "Compite",
+   "vs": "barato"
+  },
+  {
+   "id": 41,
+   "titulo": "Pedro Goyena 2500 · USD 183.000 · 160 m² cub. · USD 1.144/m² cub.",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-venta-castelar-norte-3-ambientes-apto-credito-60996384.html",
+   "precio": 183000,
+   "m2": 160,
+   "etiqueta": "Compite",
+   "vs": "caro"
+  },
+  {
+   "id": 42,
    "titulo": "Sarmiento 1583 · USD 165.000 · 144 m² cub. · USD 1.146/m² cub.",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-en-venta-castelar-norte-58677969.html",
    "precio": 165000,
@@ -392,7 +518,7 @@
    "vs": "caro"
   },
   {
-   "id": 29,
+   "id": 43,
    "titulo": "Navarro al 1200 · USD 200.000 · 174 m² cub. · USD 1.149/m² cub.",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-5-ambientes-con-escritorio-y-cochera-57016074.html",
    "precio": 200000,
@@ -401,7 +527,7 @@
    "vs": "caro"
   },
   {
-   "id": 30,
+   "id": 44,
    "titulo": "Pedro Goyena 1600 · USD 170.000 · 141 m² cub. · USD 1.206/m² cub.",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-4-amb-con-fondo-libre-venta-castelar-norte-57454215.html",
    "precio": 170000,
