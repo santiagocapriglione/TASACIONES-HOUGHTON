@@ -8,8 +8,8 @@
 - La matrícula (CPI 5710 · CMCPSI 6703) es de Houghton y queda en todos los informes.
 
 ## Estilo
-- Títulos en SkopexGothic (tipografía de marca de Houghton). Cuerpo en Inter: claro, moderno y simple.
+- Títulos en League Gothic, parecida a la de los logos. Cuerpo en Inter: claro, moderno y simple.
 - Texto corto y directo, sin relleno. Ambientes en listado simple, sin emojis.
 
-## Pendiente de marca
-- Los títulos usan la SkopexGothic embebida en `index.html`, que es semicondensada. La letra de los logos de Houghton y de Santiago es una condensada pesada distinta; hace falta el archivo de esa fuente (o su nombre) para igualarla.
+## Tipografía de títulos
+- Los títulos usan League Gothic (embebida en `index.html`), la condensada pesada más cercana a la letra de los logos. Si aparece el archivo de la fuente original de los logos, reemplazarla en `--bf`.
